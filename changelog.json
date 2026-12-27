@@ -1,0 +1,41 @@
+{
+  "latest": {
+    "version": "1.2.0.7",
+    "resources": "2026.12.24",
+    "date": "2026-12-27",
+    "apkUrl": "",
+    "apkSizeMB": 0,
+    "resourcesSizeMB": 5162,
+    "sha256": "",
+    "packLinks": [
+      {
+        "label": "GitHub Releases (res-1.2.0.7)",
+        "url": "https://github.com/Sami12901/only-football/releases/tag/res-1.2.0.7",
+        "file": "res-1.2.0.7",
+        "sizeMB": 5162
+      }
+    ]
+  },
+  "releases": [
+    {
+      "type": "app",
+      "version": "1.2.0.7",
+      "resources": "2026.12.24",
+      "date": "2026-12-27",
+      "title": {
+        "en": "Only Football 1.2.0.7"
+      },
+      "items": [
+        {
+          "en": "Initial Only Football English release (package com.onlyfootball.app)."
+        },
+        {
+          "en": "Strict English-only interface across launcher, card designer, Master League, and runtime panels."
+        },
+        {
+          "en": "Resource delivery hosted on Sami12901/only-football Releases (res-1.2.0.7)."
+        }
+      ]
+    }
+  ]
+}

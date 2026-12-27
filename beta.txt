@@ -1,0 +1,16 @@
+EFR-CHANNEL-1
+track	beta
+serial	20261227152236
+published	2026-12-27T15:22:36+00:00
+app.versionCode	311020207
+app.versionName	1.2.0.7
+app.minVersionCode	0
+app.notes	Only Football 1.2.0.7 (English edition).
+app.notes.en	Only Football 1.2.0.7 (English edition).
+resources	311020207	1f72db078ad9e7828a0bd320069fc7d565c1a5fc172921acf3daa4c953d10a3e
+bundle	1f72db078ad9e7828a0bd320069fc7d565c1a5fc172921acf3daa4c953d10a3e	1077349
+object	1f72db078ad9e7828a0bd320069fc7d565c1a5fc172921acf3daa4c953d10a3e	https://github.com/Sami12901/only-football/releases/download/res-1.2.0.7/{sha256}
+pack	1f72db078ad9e7828a0bd320069fc7d565c1a5fc172921acf3daa4c953d10a3e	0	1992294400	2bfb54f6395bf9eaee1c89f42aa822416f69ed0ab5f02cb7edc5375f88400f84
+pack	1f72db078ad9e7828a0bd320069fc7d565c1a5fc172921acf3daa4c953d10a3e	1	1992294400	ef29fc21115302d84005952fd1fc00c8e37337e736a7f9488520d3bfcc5887e8
+pack	1f72db078ad9e7828a0bd320069fc7d565c1a5fc172921acf3daa4c953d10a3e	2	1177536302	430629daf9a5238e561d68f7aa46f61c7b18c74ec02db0b1bec9a267970936d8
+sig	MEUCICNiLFT6WrJz/kIAZsBra/iTl0FpFpaQypNDCM9p6PX/AiEAp5tieMjxcZ57tAqD1LcO1vqfnmFrY/29AB5cu++oKPI=
